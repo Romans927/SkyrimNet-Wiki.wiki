@@ -1,0 +1,1 @@
+Details of advanced configuration page
